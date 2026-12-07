@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Hussain Mohamed — Computer Science student at Assiut University">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.1" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#grid)"/>
+  <rect width="1280" height="340" fill="url(#glow)"/>
+  <g>
+    <path d="M 1300.0 110.0 A 140 140 0 0 1 1160.0 -30.0" fill="none" stroke="#7DD3FC" stroke-opacity="0.20" stroke-width="1.2"/>
+    <path d="M 1300.0 170.0 A 200 200 0 0 1 1100.0 -30.0" fill="none" stroke="#7DD3FC" stroke-opacity="0.20" stroke-width="1.2"/>
+    <path d="M 1300.0 235.0 A 265 265 0 0 1 1035.0 -30.0" fill="none" stroke="#7DD3FC" stroke-opacity="0.20" stroke-width="1.2"/>
+    <path d="M 1300.0 305.0 A 335 335 0 0 1 965.0 -30.0" fill="none" stroke="#7DD3FC" stroke-opacity="0.20" stroke-width="1.2"/>
+    <path d="M 1300.0 380.0 A 410 410 0 0 1 890.0 -30.0" fill="none" stroke="#7DD3FC" stroke-opacity="0.20" stroke-width="1.2"/>
+    <line x1="1300" y1="-30" x2="1255.1" y2="397.6" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+    <line x1="1300" y1="-30" x2="1167.1" y2="379.0" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+    <line x1="1300" y1="-30" x2="1085.0" y2="342.4" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+    <line x1="1300" y1="-30" x2="1012.3" y2="289.6" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+    <line x1="1300" y1="-30" x2="952.1" y2="222.7" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+    <line x1="1300" y1="-30" x2="907.2" y2="144.9" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+    <line x1="1300" y1="-30" x2="879.4" y2="59.4" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+    <line x1="1300" y1="-30" x2="870.0" y2="-30.0" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="1"/>
+  </g>
+
+  <text x="80" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="62" font-weight="700" fill="#E2E8F0" letter-spacing="-0.5">Hussain Mohamed</text>
+  <rect x="82" y="164" width="132" height="6" rx="3" fill="url(#accent)"/>
+  <text x="80" y="224" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" fill="#94A3B8">Computer Science student at Assiut University</text>
+  <text x="80" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#38BDF8">C++  ·  ICPC problem solving  ·  interactive learning tools</text>
+  <text x="80" y="312" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#64748B">github.com/EngHussain85</text>
+</svg>
