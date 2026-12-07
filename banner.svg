@@ -40,6 +40,6 @@
   <text x="80" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="62" font-weight="700" fill="#E2E8F0" letter-spacing="-0.5">Hussain Mohamed</text>
   <rect x="82" y="164" width="132" height="6" rx="3" fill="url(#accent)"/>
   <text x="80" y="224" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" fill="#94A3B8">Computer Science student at Assiut University</text>
-  <text x="80" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#38BDF8">C++  ·  ICPC problem solving  ·  interactive learning tools</text>
+  <text x="80" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#38BDF8">C++  ·  problem solving  ·  interactive learning tools</text>
   <text x="80" y="312" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#64748B">github.com/EngHussain85</text>
 </svg>
