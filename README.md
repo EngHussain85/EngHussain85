@@ -27,7 +27,9 @@
 
 ### Featured project
 
-[تجارب الفيزياء العملي للميكانيكا والحرارة](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/) — An interactive physics lab for first-year students: eight mechanics and heat experiments, each with a step-by-step simulation, a quiz and a downloadable PDF summary.
+**[تجارب الفيزياء العملي للميكانيكا والحرارة](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/)**
+
+An interactive physics lab for first-year students: eight mechanics and heat experiments, each with a step-by-step simulation, a quiz and a downloadable PDF summary.
 
 ### Reach me
 
