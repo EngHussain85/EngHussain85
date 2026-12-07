@@ -3,10 +3,8 @@
 </div>
 
 <div align="center">
-
-**Computer Science student at Assiut University** · Assiut, Egypt
-I write C++ and build small web tools that make studying easier.
-
+  First-year Computer Science student at Assiut University · C++ · Turning hard problems into simple, interactive solutions<br/>
+  <sub>Assiut, Egypt</sub>
 </div>
 
 ---
