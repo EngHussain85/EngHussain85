@@ -27,13 +27,7 @@
 
 ### Featured project
 
-<a href="https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/">
-  <img src="./physics-lab.png" alt="Interactive physics lab experiments for mechanics and heat" width="100%" />
-</a>
-
-**Interactive physics lab experiments** — a single-page site for the physics practical exam: eight mechanics and heat experiments with step-by-step simulations, a quiz for each experiment, and downloadable summaries. Built with HTML, CSS and JavaScript, hosted on Cloudflare.
-
-[**Open the site →**](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/)
+[تجارب الفيزياء العملي للميكانيكا والحرارة](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/) — an interactive physics lab with eight experiments, a quiz per experiment and a downloadable PDF summary.
 
 ### Reach me
 
