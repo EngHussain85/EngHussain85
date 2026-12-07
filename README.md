@@ -13,7 +13,6 @@
 
 - 🎓 First-year Computer Science student at Assiut University, and group 1 leader for my year: schedules, study material and contact with professors.
 - 🛠️ I build interactive study tools: step-by-step simulations, quizzes and downloadable summaries.
-- 🌙 Dark mode, clean code, and a spider for a mascot.
 
 ### Tools I work with
 
