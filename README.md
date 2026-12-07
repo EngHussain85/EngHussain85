@@ -12,7 +12,7 @@
 ### About me
 
 - 🎓 First-year Computer Science student at Assiut University, and group leader for my year: schedules, study material and contact with professors.
-- 🧠 Going deeper into C++ and problem solving with the ICPC Assiut newcomers program, practising on Codeforces.
+- 🧠 Going deeper into C++ and problem solving, practising problems on Codeforces.
 - 🛠️ I build interactive study tools, not just notes: step-by-step simulations, quizzes and downloadable summaries my classmates actually use.
 - 🌙 Dark mode, clean code, and a spider for a logo.
 
