@@ -11,7 +11,7 @@
 
 ### About me
 
-- 🎓 First-year Computer Science student at Assiut University, and group 1 leader for my year: schedules, study material and contact with professors.
+- 🎓 First-year Computer Science student at Assiut University, and Student leader for my year.
 - 🛠️ I build interactive study tools: step-by-step simulations, quizzes and downloadable summaries.
 
 ### Tools I work with
