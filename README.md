@@ -13,8 +13,8 @@
 
 ### About me
 
-- 🎓 First-year Computer Science student at Assiut University, and leader of Group 1 in my year. I coordinate schedules, study material and everything my class needs.
-- 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations I can share with my classmates.
+- 🎓 First-year Computer Science student at Assiut University, and leader of my year.
+- 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations.
 - 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
 
 ### Tools I work with
