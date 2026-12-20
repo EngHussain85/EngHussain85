@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Hussain Mohamed — Computer Science student at Assiut University" width="100%" />
+  <img src="./banner.png" alt="Eng. Hussain Spider — Computer Science student at Assiut University — @engHussain85" width="100%" />
 </div>
 
 <div align="center">
@@ -33,4 +33,4 @@ An interactive physics lab for first-year students: eight mechanics and heat exp
 
 ### Reach me
 
-[Facebook](https://web.facebook.com/eng.Hussain85/) · [Physics lab site](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/)
+[Facebook](https://web.facebook.com/eng.Hussain85/) · [Telegram](https://t.me/EngHussain85)
