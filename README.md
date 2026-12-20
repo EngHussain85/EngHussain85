@@ -32,7 +32,7 @@
 
 **[Physics Lab: Mechanics & Heat](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/)**
 
-An interactive physics lab for first-year students: eight mechanics and heat experiments, each with a step-by-step simulation, a quiz and a downloadable PDF summary.
+An interactive physics lab for first-year students: eight mechanics and heat experiments, each with a step-by-step simulation.
 
 ### Reach me
 
