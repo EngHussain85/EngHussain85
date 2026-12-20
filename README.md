@@ -5,7 +5,7 @@
 <div align="center">
   First-year Computer Science student at Assiut University<br/>
   C++ & Web Development<br/>
-  Turning hard problems into simple, interactive solutions<br/>
+  Turning hard problems into simple with interactive solutions<br/>
   <sub>Assiut, Egypt</sub>
 </div>
 
