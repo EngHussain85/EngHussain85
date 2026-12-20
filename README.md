@@ -34,8 +34,6 @@
 
 An interactive physics lab for first-year students: eight mechanics and heat experiments, each with a step-by-step simulation, a quiz and a downloadable PDF summary.
 
-[LinkedIn](https://www.linkedin.com/in/enghussain85/) · [Telegram](https://t.me/EngHussain85)
-
 ### Reach me
 
-[Facebook](https://web.facebook.com/eng.Hussain85/) · [Telegram](https://t.me/EngHussain85)
+[LinkedIn](https://www.linkedin.com/in/enghussain85/) · [Telegram](https://t.me/EngHussain85)
