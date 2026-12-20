@@ -13,8 +13,9 @@
 
 ### About me
 
-- 🎓 First-Year CS Student at Assiut University | Student Leader
-- 🛠️ I build interactive study tools: step-by-step simulations, quizzes and downloadable summaries.
+- 🎓 First-year Computer Science student at Assiut University, and leader of Group 1 in my year. I coordinate schedules, study material and everything my class needs.
+- 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations I can share with my classmates.
+- 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
 
 ### Tools I work with
 
@@ -29,9 +30,11 @@
 
 ### Featured project
 
-**[تجارب الفيزياء العملي للميكانيكا والحرارة](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/)**
+**[Physics Lab: Mechanics & Heat](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/)**
 
 An interactive physics lab for first-year students: eight mechanics and heat experiments, each with a step-by-step simulation, a quiz and a downloadable PDF summary.
+
+[LinkedIn](https://www.linkedin.com/in/enghussain85/) · [Telegram](https://t.me/EngHussain85)
 
 ### Reach me
 
