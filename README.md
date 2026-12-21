@@ -15,7 +15,7 @@
 ### About me
 
 - 🎓 First-year Computer Science student at Assiut University
-- 🧭 Leading every detail that concerns the students in my CS cohort.
+- ⭐ Leading every detail that concerns the students in my CS cohort.
 - 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations.
 - 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
 
@@ -37,7 +37,8 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  <img src="https://img.shields.io/badge/CS50-A51C30?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
 ### Reach me
