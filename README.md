@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Hussain Spider — Computer Science student at Assiut University — @engHussain85" width="100%" />
+  <img src="./banner.png?v=2" alt="Hussain Spider — Computer Science student at Assiut University — @engHussain85" width="100%" />
 </div>
 
 <div align="center">
