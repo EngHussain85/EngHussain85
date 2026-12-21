@@ -21,7 +21,7 @@
 
 ### Projects
 
-| Project | What it is | Links |
+| Project | What it is | Live / Code |
 | --- | --- | --- |
 | **Portfolio** | My personal site: who I am, what I build, and the work behind it. | [live](https://hussain-spider-portfolio.pages.dev) · [code](https://github.com/EngHussain85/Spider-portfolio) |
 | **Golden Exams** | Study platform for FCI Assiut students — every subject, every detail, lessons and practice in one place. | [live](https://hussain-spider-golden-exams.pages.dev) · [code](https://github.com/EngHussain85/Golden-Exams) |
@@ -31,10 +31,11 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <br />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
