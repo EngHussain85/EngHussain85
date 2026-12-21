@@ -4,6 +4,7 @@
 
 <div align="center">
   First-year Computer Science student at Assiut University<br/>
+  Leading every detail that concerns the students in my CS cohort at Assiut University.<br/>
   C++ & Web Development<br/>
   Turning complex problems into simple with effective solutions<br/>
   <sub>Assiut, Egypt</sub><br/><br/>
