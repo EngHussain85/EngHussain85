@@ -15,7 +15,7 @@
 ### About me
 
 - 🎓 First-year Computer Science student at Assiut University
-- 👑 Leading every detail that concerns the students in my CS cohort.
+- 🧭 Leading every detail that concerns the students in my CS cohort.
 - 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations.
 - 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
 
