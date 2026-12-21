@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <strong>First-year Computer Science student · Faculty of Computers and Information, Assiut University (2026/2027)</strong><br/>
+  <strong>Computer Science student · Faculty of Computers and Information, Assiut University (2026/2027)</strong><br/>
   Leading every detail that concerns the students in my CS cohort at Assiut University<br/>
   C++ &amp; Web Development<br/>
   <sub>Assiut, Egypt</sub><br/><br/>
@@ -14,7 +14,7 @@
 
 ### About me
 
-- 🎓 First-year Computer Science student at Assiut University
+- 🎓 Computer Science student at Assiut University
 - 🌟 Leading every detail that concerns the students in my CS cohort at Assiut University.
 - 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations.
 - 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
