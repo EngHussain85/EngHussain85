@@ -21,11 +21,11 @@
 
 ### Projects
 
-| Project | What it is | Live |
+| Project | What it is | Links |
 | --- | --- | --- |
-| **Portfolio** | My personal site: who I am, what I build, and the work behind it. | [hussain-spider-portfolio.pages.dev](https://hussain-spider-portfolio.pages.dev) |
-| **Golden Exams** | Study platform for FCI Assiut students — every subject, every detail, lessons and practice in one place. | [hussain-spider-golden-exams.pages.dev](https://hussain-spider-golden-exams.pages.dev) |
-| **Physics Lab** | Interactive lab for the physics practical exam: 8 mechanics and heat experiments with simulations, quizzes and summaries. | [physics-lab-heat-mech.hsen-mohamed85.workers.dev](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev) |
+| **Portfolio** | My personal site: who I am, what I build, and the work behind it. | [live](https://hussain-spider-portfolio.pages.dev) · [code](https://github.com/EngHussain85/Spider-portfolio) |
+| **Golden Exams** | Study platform for FCI Assiut students — every subject, every detail, lessons and practice in one place. | [live](https://hussain-spider-golden-exams.pages.dev) · [code](https://github.com/EngHussain85/Golden-Exams) |
+| **Physics Lab** | Interactive lab for the physics practical exam: 8 mechanics and heat experiments with simulations, quizzes and summaries. | [live](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev) · [code](https://github.com/EngHussain85/physics-lab) |
 
 ### Tools I work with
 
@@ -40,6 +40,10 @@
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 </p>
+
+### Student training
+
+Available to train students in working with AI and in building their own projects. Message me on [Telegram](https://t.me/EngHussain85).
 
 ### Reach me
 
