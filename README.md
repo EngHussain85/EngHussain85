@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./banner.png" alt="Hussain Spider — Computer Science student — @engHussain85" width="100%" />
+  <img src="./banner.png" alt="Hussain Spider — Computer Science student at Assiut University — @engHussain85" width="100%" />
 </div>
 
 <div align="center">
-  <strong>First-year Computer Science student</strong><br/>
-  Leading every detail that concerns the students in my CS cohort<br/>
+  <strong>First-year Computer Science student · Faculty of Computers and Information, Assiut University (2026/2027)</strong><br/>
+  Leading every detail that concerns the students in my CS cohort at Assiut University<br/>
   C++ &amp; Web Development<br/>
   <sub>Assiut, Egypt</sub><br/><br/>
   <a href="https://hussain-spider-portfolio.pages.dev"><strong>🌐 Portfolio: hussain-spider-portfolio.pages.dev</strong></a>
@@ -14,8 +14,8 @@
 
 ### About me
 
-- 🎓 First-year Computer Science student
-- 🌟 Leading every detail that concerns the students in my CS cohort.
+- 🎓 First-year Computer Science student at Assiut University
+- 🌟 Leading every detail that concerns the students in my CS cohort at Assiut University.
 - 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations.
 - 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
 
@@ -24,7 +24,7 @@
 | Project | What it is | Live / Code |
 | --- | --- | --- |
 | **Portfolio** | My personal site: who I am, what I build, and the work behind it. | [live](https://hussain-spider-portfolio.pages.dev) · [code](https://github.com/EngHussain85/Spider-portfolio) |
-| **Golden Exams** | Study platform for FCI students — every subject, every detail, lessons and practice in one place. | [live](https://hussain-spider-golden-exams.pages.dev) · [code](https://github.com/EngHussain85/Golden-Exams) |
+| **Golden Exams** | Study platform for FCI Assiut students — every subject, every detail, lessons and practice in one place. | [live](https://hussain-spider-golden-exams.pages.dev) · [code](https://github.com/EngHussain85/Golden-Exams) |
 | **Physics Lab** | Interactive lab for the physics practical exam: 8 mechanics and heat experiments with simulations, quizzes and summaries. | [live](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev) · [code](https://github.com/EngHussain85/physics-lab) |
 
 ### Tools I work with
