@@ -6,7 +6,8 @@
   First-year Computer Science student at Assiut University<br/>
   C++ & Web Development<br/>
   Turning complex problems into simple with effective solutions<br/>
-  <sub>Assiut, Egypt</sub>
+  <sub>Assiut, Egypt</sub><br/><br/>
+  <a href="https://enghussain85.github.io/"><strong>🌐 Portfolio: enghussain85.github.io</strong></a>
 </div>
 
 ---
@@ -36,4 +37,4 @@ An interactive physics lab for first-year students: eight mechanics and heat exp
 
 ### Reach me
 
-[LinkedIn](https://www.linkedin.com/in/enghussain85/) · [Telegram](https://t.me/EngHussain85)
+[Portfolio](https://enghussain85.github.io/) · [LinkedIn](https://www.linkedin.com/in/enghussain85/) · [Telegram](https://t.me/EngHussain85)
