@@ -43,10 +43,6 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
-### Student training
-
-Available to train students in working with AI and in growing in web development, using AI to build their own websites and projects. Message me on [Telegram](https://t.me/EngHussain85).
-
 ### Reach me
 
 [Telegram](https://t.me/EngHussain85) · [LinkedIn](https://www.linkedin.com/in/engHussain85/) · [hsen.mohamed85@gmail.com](mailto:hsen.mohamed85@gmail.com)
