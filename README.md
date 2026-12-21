@@ -1,41 +1,29 @@
-<div align="center">
-  <img src="./banner.png" alt="Eng. Hussain Spider — Computer Science student at Assiut University — @engHussain85" width="100%" />
-</div>
+# Eng. Hussain Spider
 
-<div align="center">
-  First-year Computer Science student at Assiut University<br/>
-  Leading every detail that concerns the students in my CS cohort at Assiut University.<br/>
-  C++ & Web Development<br/>
-  Turning complex problems into simple with effective solutions<br/>
-  <sub>Assiut, Egypt</sub><br/><br/>
-  <a href="https://enghussain85.github.io/Spider-portfolio/"><strong>🌐 Portfolio: enghussain85.github.io/Spider-portfolio</strong></a>
-</div>
+**First-year Computer Science student · Faculty of Computers and Information, Assiut University (2026/2027)**
+
+Leading every detail that concerns the students in my CS cohort at Assiut University.
+
+I build interactive study tools and clean, fast web interfaces — C++ foundations, algorithmic problem solving, and practical pages that make studying simpler for real students.
+
+`@EngHussain85` everywhere · Assiut, Egypt
 
 ---
 
-### About me
+## Projects
 
-- 🎓 First-year Computer Science student at Assiut University, and leader of my year.
-- 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations.
-- 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
+| Project | What it is | Live |
+| --- | --- | --- |
+| **Portfolio** | My personal site: who I am, what I build, and the work behind it. | [hussain-spider-portfolio.pages.dev](https://hussain-spider-portfolio.pages.dev) |
+| **Golden Exams** | Study platform for FCI Assiut students — every subject, every detail, lessons and practice in one place. | [hussain-spider-golden-exams.pages.dev](https://hussain-spider-golden-exams.pages.dev) |
+| **Physics Lab** | Interactive lab for the physics practical exam: 8 mechanics and heat experiments with simulations, quizzes and summaries. | [physics-lab-heat-mech.hsen-mohamed85.workers.dev](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev) |
 
-### Tools I work with
+---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-</p>
+## Toolbox
 
-### Featured project
+`C++` · `HTML` · `CSS` · `JavaScript` · `CS50` · `ICPC Assiut Newcomers` · `Codeforces`
 
-**[Physics Lab: Mechanics & Heat](https://physics-lab-heat-mech.hsen-mohamed85.workers.dev/)**
+---
 
-An interactive physics lab for first-year students: eight mechanics and heat experiments, each with a step-by-step simulation.
-
-### Reach me
-
-[Portfolio](https://enghussain85.github.io/Spider-portfolio/) · [LinkedIn](https://www.linkedin.com/in/enghussain85/) · [Telegram](https://t.me/EngHussain85)
+**Contact:** [hsen.mohamed85@gmail.com](mailto:hsen.mohamed85@gmail.com) · [Telegram](https://t.me/EngHussain85) · [LinkedIn](https://www.linkedin.com/in/engHussain85/)
