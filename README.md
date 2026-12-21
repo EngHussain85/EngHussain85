@@ -4,7 +4,7 @@
 
 <div align="center">
   <strong>Computer Science student · Faculty of Computers and Information, Assiut University (2026/2027)</strong><br/>
-  Leading every detail that concerns the students in my CS cohort at Assiut University<br/>
+  Leader of my CS cohort at Assiut University<br/>
   C++ &amp; Web Development<br/>
   <sub>Assiut, Egypt</sub><br/><br/>
   <a href="https://hussain-spider-portfolio.pages.dev"><strong>🌐 Portfolio: hussain-spider-portfolio.pages.dev</strong></a>
@@ -15,7 +15,7 @@
 ### About me
 
 - 🎓 Computer Science student at Assiut University
-- 🌟 Leading every detail that concerns the students in my CS cohort at Assiut University.
+- 🌟 Leader of my CS cohort at Assiut University.
 - 🧠 I learn by building: I take hard topics and turn them into simple, interactive explanations.
 - 💻 Right now I'm going deep into C++, problem solving and web development, with data and AI next.
 
