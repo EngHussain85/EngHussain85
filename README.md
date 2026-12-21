@@ -1,6 +1,6 @@
 # Eng. Hussain Spider
 
-**First-year Computer Science student · Faculty of Computers and Information, Assiut University (2026/2027)**
+**A Computer Science student at Assiut University building sharp and interactive websites that students actually use.**
 
 Leading every detail that concerns the students in my CS cohort at Assiut University.
 
