@@ -43,6 +43,10 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
+### Student training
+
+Available for training and help during vacation periods: working with AI as a daily tool, and taking a project from an idea to something live. Message me on [Telegram](https://t.me/EngHussain85).
+
 ### Reach me
 
 [Telegram](https://t.me/EngHussain85) · [LinkedIn](https://www.linkedin.com/in/engHussain85/) · [hsen.mohamed85@gmail.com](mailto:hsen.mohamed85@gmail.com)
